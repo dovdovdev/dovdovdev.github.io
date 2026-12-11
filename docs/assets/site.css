@@ -1,11 +1,11 @@
 /* VOICE   occasion: a confident indie app studio, loud and friendly like a games publisher
    IDEA    a Play Store shelf turned into a poster: app icons are the stars of the page
    PICTURE a floating cluster of the six live app icons, large, on white
-   COLOUR  white ground everywhere, near-black ink, hot orange #ff4b1f accent, each app keeps its own colour on its card
+   COLOUR  white ground everywhere, near-black ink, Apple blue #0071e3 accent, each app keeps its own colour on its card
    TYPE    Apple-style: SF Pro on Apple devices, Inter elsewhere; semibold tight headlines, 17px body
-   LAYOUT  laptop: title top-left, icon cluster right, full-bleed orange; phone: title, icons, buttons */
+   LAYOUT  laptop: title top-left, icon cluster right, full-bleed blue; phone: title, icons, buttons */
 
-:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#ffffff;--ink:#111114;--soft:#5b5b66;--line:#e7e7ec;--card:#f5f5f7;--hot:#ff4b1f;--sun:#ffd23f;--night:#111114}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#ffffff;--ink:#111114;--soft:#5b5b66;--line:#e7e7ec;--card:#f5f5f7;--hot:#0071e3;--sun:#ffd23f;--night:#111114}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,Helvetica,Arial,sans-serif;letter-spacing:-.022em;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
