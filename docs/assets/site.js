@@ -26,3 +26,19 @@
     });
   });
 }
+{
+  const root = document.documentElement;
+  const dark = window.matchMedia('(prefers-color-scheme: dark)');
+  const current = () => root.dataset.theme || (dark.matches ? 'dark' : 'light');
+  const label = btn => btn.setAttribute('aria-label', current() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  document.querySelectorAll('.theme').forEach(btn => {
+    label(btn);
+    btn.addEventListener('click', () => {
+      const next = current() === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      document.querySelectorAll('.theme').forEach(label);
+    });
+  });
+  dark.addEventListener('change', () => document.querySelectorAll('.theme').forEach(label));
+}
